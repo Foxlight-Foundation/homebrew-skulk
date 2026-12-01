@@ -1,7 +1,7 @@
 # Foxlight Homebrew tap
 
-This is the official Homebrew tap for the Skulk desktop application and the
-recommended Skulk installation path on supported Macs.
+This is the official Homebrew tap for Foxlight desktop applications on
+supported Macs, including **Skulk** and **Sovereign**.
 
 ## Install Skulk
 
@@ -48,3 +48,29 @@ and forming a multi-node cluster, see the public
 
 Release artifacts are hosted at
 [releases.foxlight.ai](https://releases.foxlight.ai/desktop/macos/latest.json).
+
+## Install Sovereign
+
+```bash
+brew install --cask Foxlight-Foundation/skulk/sovereign
+```
+
+The `sovereign` cask installs the signed and notarized **Sovereign** app on
+Apple Silicon Macs running macOS 13 (Ventura) or newer. Sovereign keeps
+verified local copies of AI models and runs independently of Skulk, hosted
+accounts, or a GPU.
+
+## Upgrade Sovereign
+
+```bash
+brew upgrade --cask Foxlight-Foundation/skulk/sovereign
+```
+
+## Uninstall Sovereign
+
+```bash
+brew uninstall --cask sovereign
+```
+
+Uninstalling the app leaves your preserved model library on disk. For Windows,
+Linux, and source installs, see [sovereign.foxlight.ai](https://sovereign.foxlight.ai/download/).

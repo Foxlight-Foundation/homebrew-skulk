@@ -30,7 +30,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Register checked-out tap
         run: brew tap --custom-remote Foxlight-Foundation/skulk "${GITHUB_WORKSPACE}"
-      - name: Audit cask
-        run: brew audit --cask --strict Foxlight-Foundation/skulk/skulk
+      - name: Audit casks
+        run: |
+          brew audit --cask --strict Foxlight-Foundation/skulk/skulk
+          brew audit --cask --strict Foxlight-Foundation/skulk/sovereign
       - name: Check cask style
-        run: brew style Foxlight-Foundation/skulk/skulk
+        run: |
+          brew style Foxlight-Foundation/skulk/skulk
+          brew style Foxlight-Foundation/skulk/sovereign
