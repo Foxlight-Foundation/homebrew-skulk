@@ -29,7 +29,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Register checked-out tap
-        run: brew tap --custom-remote Foxlight-Foundation/skulk "${GITHUB_WORKSPACE}"
+        run: |
+          brew tap --custom-remote Foxlight-Foundation/skulk "${GITHUB_WORKSPACE}"
+          brew trust Foxlight-Foundation/skulk
       - name: Audit casks
         run: |
           brew audit --cask --strict Foxlight-Foundation/skulk/skulk
