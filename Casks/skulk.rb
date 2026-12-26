@@ -1,8 +1,8 @@
 cask "skulk" do
-  version "2.5.1"
-  sha256 "3c9e8baccadd93be3b089ec4e46f49481d97b41eee296c8d174e47ad5a4358c9"
+  version "2.6.0"
+  sha256 "a95918b8cd8d1fbbc131c196df5281d992b309758bb27fbdf072c134142ffa78"
 
-  url "https://releases.foxlight.ai/desktop/macos/#{version}/5/Skulk-2.5.1-5-macOS-arm64.dmg"
+  url "https://releases.foxlight.ai/desktop/macos/#{version}/15/Skulk-2.6.0-15-macOS-arm64.dmg"
   name "Skulk"
   desc "Desktop operator for Skulk clusters"
   homepage "https://github.com/Foxlight-Foundation/Skulk"
