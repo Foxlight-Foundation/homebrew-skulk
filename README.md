@@ -74,3 +74,22 @@ brew uninstall --cask sovereign
 
 Uninstalling the app leaves your preserved model library on disk. For Windows,
 Linux, and source installs, see [sovereign.foxlight.ai](https://sovereign.foxlight.ai/download/).
+
+## Install skulk-capnode
+
+```bash
+brew install Foxlight-Foundation/skulk/skulk-capnode
+```
+
+Installs the lightweight standalone Rust Capability & App Node daemon from
+[`Foxlight-Foundation/skulk-node-sdk`](https://github.com/Foxlight-Foundation/skulk-node-sdk)
+(macOS Apple Silicon and Linux `x86_64` / `arm64`). Useful for hosting
+non-inference capability nodes, running `--dev-sidecar` during local app
+development, or proxying a Skulk 2.6+ cluster over loopback OpenAI APIs.
+
+```bash
+skulk-capnode --echo-demo
+```
+
+See the [Node & App SDK quickstart](https://developers.foxlight.ai/build/node-sdk/quickstart/)
+for Node.js, Python, and Rust SDK usage.

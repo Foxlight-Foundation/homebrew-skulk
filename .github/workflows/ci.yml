@@ -32,11 +32,13 @@ jobs:
         run: |
           brew tap --custom-remote Foxlight-Foundation/skulk "${GITHUB_WORKSPACE}"
           brew trust Foxlight-Foundation/skulk
-      - name: Audit casks
+      - name: Audit casks and formulas
         run: |
           brew audit --cask --strict Foxlight-Foundation/skulk/skulk
           brew audit --cask --strict Foxlight-Foundation/skulk/sovereign
-      - name: Check cask style
+          brew audit --formula --strict Foxlight-Foundation/skulk/skulk-capnode
+      - name: Check cask and formula style
         run: |
           brew style Foxlight-Foundation/skulk/skulk
           brew style Foxlight-Foundation/skulk/sovereign
+          brew style Foxlight-Foundation/skulk/skulk-capnode
